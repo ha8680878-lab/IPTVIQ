@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BEST 4K | الموزع الرسمي في العراق 🇮🇶</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/all.min.css">
+    <style>
+        :root {
+            --plat-gold: #e5d19e;
+            --plat-light: #f4e9cd;
+            --deep-blue: #020b1a; 
+            --glass-blue: rgba(10, 31, 64, 0.6); 
+            --neon-blue: 0 0 25px rgba(37, 117, 252, 0.4);
+            --text-main: #fff;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { 
+            font-family: 'Segoe UI', Tahoma, sans-serif; 
+            background: var(--deep-blue); 
+            color: var(--text-main); 
+            overflow-x: hidden; 
+            line-height: 1.8;
+        }
+
+        /* ===== Hero & Animated Bubbles ===== */
+        .hero {
+            position: relative;
+            height: 90vh;
+            background: radial-gradient(circle at center, #0a1f40 0%, #020b1a 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            border-bottom: 2px solid var(--plat-gold);
+        }
+
+        .bubbles-container { position: absolute; width: 100%; height: 100%; top: 0; left: 0; pointer-events: none; }
+        
+        .bubble {
+            position: absolute;
+            bottom: -150px;
+            background: var(--glass-blue);
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(229, 209, 158, 0.3);
+            border-radius: 20px;
+            padding: 12px 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--plat-light);
+            font-weight: bold;
+            box-shadow: var(--neon-blue); 
+            animation: floatUp 12s infinite linear;
+            white-space: nowrap;
+        }
+
+        @keyframes floatUp {
+            0% { transform: translateY(0) rotate(0deg); opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translateY(-115vh) rotate(10deg); opacity: 0; }
+        }
+
+        /* ===== Digital Logo (Exact Replica Style) ===== */
+        .digital-logo {
+            width: 190px;
+            height: 190px;
+            border: 5px solid var(--plat-gold);
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            background: #000;
+            box-shadow: 0 0 40px rgba(229, 209, 158, 0.4);
+            margin: 0 auto;
+        }
+
+        .logo-top { font-size: 26px; font-weight: 900; color: var(--plat-light); letter-spacing: 2px; margin-top: 15px; }
+        
+        .logo-mid {
+            border: 3px solid var(--plat-gold);
+            padding: 2px 25px;
+            font-size: 36px;
+            font-weight: 900;
+            margin: 5px 0;
+            color: var(--plat-gold);
+        }
+
+        .logo-bottom {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            background: linear-gradient(90deg, #d4af37, #e5d19e, #d4af37);
+            color: #000;
+            font-size: 14px;
+            font-weight: 900;
+            padding: 8px 0;
+            border-bottom-left-radius: 100px;
+            border-bottom-right-radius: 100px;
+            text-align: center;
+        }
+
+        /* ===== Content Design ===== */
+        .container { max-width: 1100px; margin: auto; padding: 40px 20px; }
+        .section-title { text-align: center; color: var(--plat-gold); margin: 60px 0 40px; font-size: 2.5rem; text-shadow: var(--neon-blue); }
+
+        .grid { display: grid; gap: 30px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+        
+        .card {
+            background: rgba(10, 31, 64, 0.2);
+            border: 1px solid rgba(229, 209, 158, 0.1);
+            padding: 40px 20px;
+            border-radius: 25px;
+            text-align: center;
+            transition: 0.4s;
+        }
+        .card:hover { border-color: var(--plat-gold); transform: translateY(-10px); background: rgba(10, 31, 64, 0.4); }
+
+        .price { font-size: 42px; color: var(--plat-light); font-weight: 900; margin: 15px 0; }
+        
+        .detail-panel {
+            background: #020710;
+            border-right: 5px solid var(--plat-gold);
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 25px;
+        }
+        .detail-panel h4 { color: var(--plat-gold); margin-bottom: 15px; font-size: 1.4rem; display: flex; align-items: center; gap: 10px; }
+        .detail-panel p, .detail-panel li { color: #ccc; font-size: 1rem; }
+        
+        .badge { background: #01040a; color: var(--plat-gold); padding: 6px 14px; border-radius: 8px; font-weight: bold; border: 1px solid var(--plat-gold); font-family: monospace; font-size: 1.2rem; }
+        
+        .apk-link {
+            display: inline-block;
+            margin-top: 10px;
+            color: var(--plat-light);
+            text-decoration: none;
+            border-bottom: 1px dashed var(--plat-gold);
+            font-weight: bold;
+        }
+
+        .btn-action {
+            background: linear-gradient(45deg, #25d366, #128c7e);
+            color: #fff;
+            padding: 22px 55px;
+            border-radius: 60px;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 15px;
+            font-weight: bold;
+            font-size: 1.4rem;
+            margin-top: 30px;
+            box-shadow: 0 15px 30px rgba(37, 211, 102, 0.3);
+            transition: 0.3s;
+        }
+        .btn-action:hover { transform: scale(1.05); }
+
+        footer { text-align: center; padding: 80px 20px; border-top: 1px solid #222; }
+        .status-badge { color: #25d366; font-size: 0.9rem; font-weight: bold; border: 1px solid #25d366; padding: 2px 10px; border-radius: 20px; }
+    </style>
+</head>
+<body>
+
+<section class="hero">
+    <div class="bubbles-container" id="bubbles"></div>
+
+    <div style="text-align: center; z-index: 10;">
+        <div class="digital-logo">
+            <div class="logo-top">BEST</div>
+            <div class="logo-mid">4K</div>
+            <div class="logo-bottom">ULTRAHD</div>
+        </div>
+        <h1 style="margin-top:30px; font-size: 3.5rem;">BEST 4K OFFICIAL</h1>
+        <p style="color: var(--plat-gold); font-size: 1.4rem; letter-spacing: 2px; font-weight: bold;">الموزع الرسمي المعتمد في العراق 🇮🇶</p>
+        <p style="margin-top: 10px;"><span class="status-badge">● السيرفر متصل ويعمل بكفاءة عالية</span></p>
+    </div>
+</section>
+
+<div class="container">
+    
+    <h2 class="section-title">خطط الاشتراك الرسمية</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>اشتراك 1 شهر</h3>
+            <div class="price">7,000 <small style="font-size: 14px;">IQD</small></div>
+            <p>تجربة كاملة للمحتوى</p>
+        </div>
+        <div class="card" style="border: 2px solid var(--plat-gold);">
+            <h3>اشتراك 3 أشهر</h3>
+            <div class="price">12,000 <small style="font-size: 14px;">IQD</small></div>
+            <p>الباقة الأكثر طلباً</p>
+        </div>
+        <div class="card">
+            <h3>اشتراك 6 أشهر</h3>
+            <div class="price">20,000 <small style="font-size: 14px;">IQD</small></div>
+            <p>ضمان الثبات والتميز</p>
+        </div>
+        <div class="card">
+            <h3>اشتراك 12 شهر</h3>
+            <div class="price">30,000 <small style="font-size: 14px;">IQD</small></div>
+            <p>القيمة الأفضل للتوفير</p>
+        </div>
+    </div>
+
+    <div style="text-align: center;">
+        <a href="https://wa.me/9647829666002" class="btn-action">
+            <i class="fab fa-whatsapp"></i> تفعيل التجربة المجانية (12 ساعة)
+        </a>
+    </div>
+
+    <h2 class="section-title">دليل المستخدم الشامل</h2>
+    
+    <div class="detail-panel">
+        <h4><i class="fas fa-info-circle"></i> لماذا سيرفر BEST 4K؟</h4>
+        <p>يتميز السيرفر بأضخم مكتبة قنوات مباشرة (12,000+ قناة) ومكتبة أفلام VOD يتم تحديثها يومياً، مع تكنولوجيا Anti-Freeze لضمان استقرار البث أثناء ذروة المباريات الكبرى.</p>
+    </div>
+
+    <div class="detail-panel">
+        <h4><i class="fas fa-download"></i> دليل التحميل والتركيب</h4>
+        <p><strong>أجهزة الأندرويد والشاشات الذكية:</strong></p>
+        <p>• تحميل مباشر للملف: <a href="https://sh-apps.cyou/apk/BEST4K.apk" class="apk-link">تطبيق BEST 4K (ملف APK)</a></p>
+        <p>• أو استخدم كود تطبيق Downloader: <span class="badge">4056700</span></p>
+        <br>
+        <p><strong>أجهزة الآيفون و Apple TV:</strong></p>
+        <p>• حمل تطبيق <strong>NEXT+</strong> أو <strong>CASTORA</strong>.</p>
+        <p>• استخدم كود تفعيل السيرفر: <span class="badge">4949</span></p>
+        <p>• بيانات الهوست: <span style="color: var(--plat-gold);">http://39kent-cdn.streamcorex.net:8080</span></p>
+    </div>
+
+    <div class="detail-panel">
+        <h4><i class="fas fa-network-wired"></i> ملاحظات الأداء</h4>
+        <p>للحصول على دقة 4K مستقرة، نوصي باستخدام إنترنت **الألياف الضوئية (Fiber)**. كما أن الاشتراك يدعم العمل على **جهاز واحد فقط** في نفس اللحظة.</p>
+    </div>
+
+</div>
+
+<footer>
+    <p style="color: var(--plat-gold); font-weight: bold; font-size: 1.3rem;">BEST 4K - الموزع الرسمي في العراق</p>
+    <p style="color: #666; margin-top: 15px;">جميع الحقوق محفوظة © 2026</p>
+    <p style="color: #444; font-size: 0.9rem; margin-top: 5px;">للتواصل والدعم الفني (واتساب): 07829666002</p>
+</footer>
+
+<script>
+    const container = document.getElementById('bubbles');
+    const items = ['NETFLIX', 'beIN SPORTS', 'SHAHID VIP', 'BEST 4K', 'OSN', 'TOD', 'HBO MAX'];
+
+    for (let i = 0; i < 18; i++) {
+        const item = items[Math.floor(Math.random() * items.length)];
+        const bubble = document.createElement('div');
+        bubble.className = 'bubble';
+        bubble.innerText = item;
+        bubble.style.left = Math.random() * 92 + '%';
+        bubble.style.animationDelay = Math.random() * 10 + 's';
+        bubble.style.animationDuration = (Math.random() * 5 + 10) + 's';
+        container.appendChild(bubble);
+    }
+</script>
+
+</body>
+</html>
